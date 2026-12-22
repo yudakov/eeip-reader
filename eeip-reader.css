@@ -1,14 +1,16 @@
-body, header, footer {
+body, header, footer,
+div[class^="LecturesPreview_lectures_menu__"]{
 	background-color: #2B2F35 !important;
+}
+div[class^="LecturesPreview_lectures_menu__"] button{
+	background-color: #424851 !important;
+	padding: 10px;
 }
 main {
 	padding: 1em 3.5em 1.5em 4em !important;
 	/* ширина страницы */
 	background-color: #fff;
-	box-shadow1: 0 0 2em #212428;
 	box-shadow: 0 0 2em #131416;
-	box-shadow1: 0 0 2em #0F1011;
-	box-shadow1: 0 0 2em #000;
 }
 main[class*="ChapterLayout_main__"] {
 	max-width: 57em !important;
