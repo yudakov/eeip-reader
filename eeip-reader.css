@@ -1,0 +1,138 @@
+body, header, footer {
+	background-color: #2B2F35 !important;
+}
+main {
+	/* ширина страницы */
+	max-width: 56em !important;
+	padding: 0 3em 1.5em 3em !important;
+	background-color: #fff;
+}
+
+header {
+	position: inherit !important;
+	border-color: #34393F !important;
+}
+
+header a {
+	background: default !important;
+}
+
+header a[class*="button_root--green-light__"] {
+	background-color: inherit !important;
+}
+
+aside * {
+	background: inherit !important;
+	border: none !important;
+}
+
+aside * {
+	color: #aaa;
+}
+
+aside a[class*="ChapterItem_disabled_link--active"] {
+	color: #000;
+	font-weight: bold;
+}
+
+aside div[class*="ChapterItem_link--active__"] {
+	background-color: #424851 !important;
+	border-radius: 2px;
+}
+
+
+aside div[class^="sidebar_fixed__"] {
+	height: auto !important;
+	position: none !important;
+}
+
+aside div[class^="sidebar_fixed__"]::before,
+aside div[class^="sidebar_fixed__"]::after{
+	display:none
+}
+
+main div, main li {
+	/* гарнитура шрифта */
+	font-family: Times New Roman !important;
+}
+
+main div p {
+	/* межстрочный интервал */
+	line-height: 1.2em;
+}
+
+main h1, aside a, aside h4 {
+	line-height: inherit !important;
+}
+
+aside ul {
+	padding-left: 1.5em;
+}
+
+aside ul[class^="LecturesSidebar_list__"] {
+	padding-left: 0;
+}
+
+aside div[class^="LecturesSidebar_lecture__title_wrapper__"],
+aside div[class^="LecturesSidebar_topic__title_wrapper__"],
+aside div[class^="ChapterItem_link__"] {
+	padding-left: 0.5em;
+}
+
+aside div[class^="LecturesSidebar_topic__title_wrapper__"] {
+	border-radius: 0;
+	background-image: linear-gradient(to right, #34393F, #2B2F35) !important;
+}
+
+aside li {
+	line-height: 1.1em;
+}
+
+aside a {
+	padding: 0.125em 0;
+}
+
+aside div[class^="LecturesSidebar_lecture__title__"]{
+	padding-bottom: 0;
+}
+
+aside ul[class^="LecturesSidebar_content_list__"] {
+	padding-top: 0.5em;
+	padding-bottom: 0.5em;
+}
+
+main h1 {
+	line-height: 1em !important;
+}
+
+main div p, main div span {
+	/* размер шрифта основного текста */
+	font-size: 1.2em !important;
+}
+
+main span[class^="ProgressBar_label__text__"] {
+	font-size: 1.4rem !important;
+}
+
+main ol, main ol span, main table,
+main table span {
+	/* размер шрифта списков и таблиц */
+	font-size: 1.85rem !important;
+}
+
+main li {
+	/* отступы внутри списка */
+	margin-bottom: 0.5em;
+}
+
+main ol {
+	/* оформление списка снаружи */
+	border-top: 1px solid #ccc;
+	border-bottom: 1px solid #ccc;
+	padding-top: 1em;
+	padding-bottom: 1em;
+}
+
+footer *, header * {
+	color: #666 !important;
+}
