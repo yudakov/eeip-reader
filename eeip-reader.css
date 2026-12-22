@@ -10,7 +10,6 @@ div[class^="LecturesPreview_lectures_menu__"] button {
 
 main {
 	padding: 1em 4em 1.5em 4em !important;
-	/* ширина страницы */
 	background-color: #fff;
 	box-shadow: 0 0 2em #131416;
 }
@@ -68,7 +67,6 @@ aside div[class^="sidebar_fixed__"]::after {
 
 main[class*="ChapterLayout_main__"] div,
 main[class*="ChapterLayout_main__"] li {
-	/* гарнитура шрифта */
 	font-family: Times New Roman !important;
 }
 
@@ -78,25 +76,22 @@ div[class^="Contacts_container__"] {
 }
 
 main div[class^="CSVPreview_root__"] p {
-	/* межстрочный интервал */
 	line-height: 1.2em;
 	text-indent: 4rem;
-  text-align: justify;
-  hyphens: auto;
+	text-align: justify;
+	hyphens: auto;
 }
 
 main div[class^="CSVPreview_root__"] p,
 main div[class^="CSVPreview_root__"] span,
 main div[class^="CSVPreview_root__"] li {
-	/* размер шрифта основного текста */
 	font-size: 2rem !important;
 }
 
 main div[class^="CSVPreview_root__"] p[align=center] {
-	/* межстрочный интервал */
 	text-indent: 0;
-  text-align: center;
-  hyphens: none;
+	text-align: center;
+	hyphens: none;
 }
 
 main h1, aside a, aside h4 {
@@ -149,17 +144,14 @@ main span[class^="ProgressBar_label__text__"] {
 
 main ol, main ol span, main table,
 main table span {
-	/* размер шрифта списков и таблиц */
 	font-size: 1.85rem !important;
 }
 
 main li {
-	/* отступы внутри списка */
 	margin-bottom: 0.5em;
 }
 
 main ol {
-	/* оформление списка снаружи */
 	border-top: 1px solid #ccc;
 	border-bottom: 1px solid #ccc;
 	padding-top: 1em;
