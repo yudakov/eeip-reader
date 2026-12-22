@@ -1,17 +1,20 @@
 body, header, footer,
-div[class^="LecturesPreview_lectures_menu__"]{
+div[class^="LecturesPreview_lectures_menu__"] {
 	background-color: #2B2F35 !important;
 }
-div[class^="LecturesPreview_lectures_menu__"] button{
+
+div[class^="LecturesPreview_lectures_menu__"] button {
 	background-color: #424851 !important;
 	padding: 10px;
 }
+
 main {
 	padding: 1em 4em 1.5em 4em !important;
 	/* ширина страницы */
 	background-color: #fff;
 	box-shadow: 0 0 2em #131416;
 }
+
 main[class*="ChapterLayout_main__"] {
 	max-width: 57em !important;
 	padding-top: 0 !important;
@@ -42,6 +45,7 @@ aside * {
 aside a[class*="ChapterItem_disabled_link__"] {
 	color: #666;
 }
+
 aside a[class*="ChapterItem_disabled_link--active"] {
 	color: #000;
 	font-weight: bold;
@@ -59,18 +63,13 @@ aside div[class^="sidebar_fixed__"] {
 }
 
 aside div[class^="sidebar_fixed__"]::before,
-aside div[class^="sidebar_fixed__"]::after{
+aside div[class^="sidebar_fixed__"]::after {
 	display:none
 }
 
 main[class*="ChapterLayout_main__"] div, main[class*="ChapterLayout_main__"] li {
 	/* гарнитура шрифта */
 	font-family: Times New Roman !important;
-}
-
-main div[class^="DisciplinesList_main__l4KlB"] [class="DisciplinesItem_title__p"] {
-	line-clamp: none;
-	-webkit-line-clamp: none;
 }
 
 div[class^="Contacts_container__"] {
@@ -114,7 +113,7 @@ aside a {
 	padding: 0.125em 0;
 }
 
-aside div[class^="LecturesSidebar_lecture__title__"]{
+aside div[class^="LecturesSidebar_lecture__title__"] {
 	padding-bottom: 0;
 }
 
