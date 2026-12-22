@@ -39,6 +39,9 @@ aside * {
 	color: #aaa;
 }
 
+aside a[class*="ChapterItem_disabled_link__"] {
+	color: #666;
+}
 aside a[class*="ChapterItem_disabled_link--active"] {
 	color: #000;
 	font-weight: bold;
