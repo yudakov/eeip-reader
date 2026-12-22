@@ -4,9 +4,10 @@
 ## Как настроить:
 1. Открываем браузер Chrome, устанавливаем для него расширение: [User JavaScript and CSS](https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld).
 2. В процессе установки потребуется разрешить выполнять JavaScript-ы. Подсказка, как это сделать, будет.
-3. В браузере справа от адресной строки находим иконку "User JavaScript and CSS", выбираем "Новое правило для сайта".
-4. Откроется окно, там в поле "SCSS" вставляем текст из файла: [eeip-reader.css](eeip-reader.css).
-5. Жмём сохранить. Готово.
+3. Открываем в браузере какую-нибудь лекцию в разделе "Обучение" на [eeip.online](https://eeip.online/education).
+4. Справа от адресной строки находим иконку "User JavaScript and CSS", выбираем "Новое правило для сайта".
+5. Откроется окно, там в поле "SCSS" вставляем текст из файла: [eeip-reader.css](eeip-reader.css).
+6. Жмём сохранить. Готово.
 
 
 ## Как пользоваться:
