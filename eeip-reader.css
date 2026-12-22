@@ -56,7 +56,6 @@ aside div[class*="ChapterItem_link--active__"] {
 	border-radius: 2px;
 }
 
-
 aside div[class^="sidebar_fixed__"] {
 	height: auto !important;
 	position: none !important;
@@ -64,7 +63,7 @@ aside div[class^="sidebar_fixed__"] {
 
 aside div[class^="sidebar_fixed__"]::before,
 aside div[class^="sidebar_fixed__"]::after {
-	display:none
+	display: none;
 }
 
 main[class*="ChapterLayout_main__"] div, main[class*="ChapterLayout_main__"] li {
@@ -77,9 +76,12 @@ div[class^="Contacts_container__"] {
 	padding: 2em;
 }
 
-main div p {
+main div[class^="CSVPreview_root__"] p {
 	/* межстрочный интервал */
 	line-height: 1.2em;
+	text-indent: 4rem;
+  text-align: justify;
+  hyphens: auto;
 }
 
 main h1, aside a, aside h4 {
@@ -126,7 +128,7 @@ main h1 {
 	line-height: 1em !important;
 }
 
-main div p, main div span {
+main div[class^="CSVPreview_root__"] p, main div[class^="CSVPreview_root__"] span, main div[class^="CSVPreview_root__"] li {
 	/* размер шрифта основного текста */
 	font-size: 2rem !important;
 }
