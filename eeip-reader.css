@@ -66,7 +66,8 @@ aside div[class^="sidebar_fixed__"]::after {
 	display: none;
 }
 
-main[class*="ChapterLayout_main__"] div, main[class*="ChapterLayout_main__"] li {
+main[class*="ChapterLayout_main__"] div,
+main[class*="ChapterLayout_main__"] li {
 	/* гарнитура шрифта */
 	font-family: Times New Roman !important;
 }
@@ -84,7 +85,9 @@ main div[class^="CSVPreview_root__"] p {
   hyphens: auto;
 }
 
-main div[class^="CSVPreview_root__"] p, main div[class^="CSVPreview_root__"] span, main div[class^="CSVPreview_root__"] li {
+main div[class^="CSVPreview_root__"] p,
+main div[class^="CSVPreview_root__"] span,
+main div[class^="CSVPreview_root__"] li {
 	/* размер шрифта основного текста */
 	font-size: 2rem !important;
 }
