@@ -7,7 +7,7 @@ div[class^="LecturesPreview_lectures_menu__"] button{
 	padding: 10px;
 }
 main {
-	padding: 1em 3.5em 1.5em 4em !important;
+	padding: 1em 4em 1.5em 4em !important;
 	/* ширина страницы */
 	background-color: #fff;
 	box-shadow: 0 0 2em #131416;
@@ -182,4 +182,8 @@ main div[class^="cell_wrapper__"] {
 
 footer *, header * {
 	color: #666 !important;
+}
+
+footer a[class*="SocialNetwork_link__"] {
+	background-color: #444;
 }
