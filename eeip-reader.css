@@ -2,11 +2,17 @@ body, header, footer {
 	background-color: #2B2F35 !important;
 }
 main {
+	padding: 1em 3.5em 1.5em 4em !important;
 	/* ширина страницы */
-	max-width: 56em !important;
-	padding: 0 3em 1.5em 3em !important;
 	background-color: #fff;
-	box-shadow: 0 0 1em #131416;
+	box-shadow1: 0 0 2em #212428;
+	box-shadow: 0 0 2em #131416;
+	box-shadow1: 0 0 2em #0F1011;
+	box-shadow1: 0 0 2em #000;
+}
+main[class*="ChapterLayout_main__"] {
+	max-width: 57em !important;
+	padding-top: 0 !important;
 }
 
 header {
@@ -52,9 +58,19 @@ aside div[class^="sidebar_fixed__"]::after{
 	display:none
 }
 
-main div, main li {
+main[class*="ChapterLayout_main__"] div, main[class*="ChapterLayout_main__"] li {
 	/* гарнитура шрифта */
 	font-family: Times New Roman !important;
+}
+
+main div[class^="DisciplinesList_main__l4KlB"] [class="DisciplinesItem_title__p"] {
+	line-clamp: none;
+	-webkit-line-clamp: none;
+}
+
+div[class^="Contacts_container__"] {
+	background-color: #fff;
+	padding: 2em;
 }
 
 main div p {
@@ -136,6 +152,27 @@ main ol {
 
 main div[id^="ftn"] span {
 	font-size: 75% !important;
+}
+
+main div.grid p, main div.grid span {
+	font-family: Mulish, Arial, Helvetica, sans-serif !important;
+	font-size: 1.25rem !important;
+	line-height: 1.1em;
+}
+
+main div.grid li[class^="event_list_list__item__"] {
+	white-space: inherit;
+	
+}
+
+main div.grid div[class^="event_list_list__item__"] {
+	padding: 0;
+	height: auto;
+	opacity: 50%;
+}
+
+main div[class^="cell_wrapper__"] {
+	padding: 0;
 }
 
 footer *, header * {
