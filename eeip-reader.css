@@ -84,6 +84,18 @@ main div[class^="CSVPreview_root__"] p {
   hyphens: auto;
 }
 
+main div[class^="CSVPreview_root__"] p, main div[class^="CSVPreview_root__"] span, main div[class^="CSVPreview_root__"] li {
+	/* размер шрифта основного текста */
+	font-size: 2rem !important;
+}
+
+main div[class^="CSVPreview_root__"] p[align=center] {
+	/* межстрочный интервал */
+	text-indent: 0;
+  text-align: center;
+  hyphens: none;
+}
+
 main h1, aside a, aside h4 {
 	line-height: inherit !important;
 }
@@ -126,11 +138,6 @@ aside ul[class^="LecturesSidebar_content_list__"] {
 
 main h1 {
 	line-height: 1em !important;
-}
-
-main div[class^="CSVPreview_root__"] p, main div[class^="CSVPreview_root__"] span, main div[class^="CSVPreview_root__"] li {
-	/* размер шрифта основного текста */
-	font-size: 2rem !important;
 }
 
 main span[class^="ProgressBar_label__text__"] {
