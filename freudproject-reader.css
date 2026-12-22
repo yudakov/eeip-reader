@@ -1,13 +1,9 @@
-* {
+*, #header, #page .container-inner, div.main {
 	background-color: inherit !important;
 }
 
 body {
 	background-color: #2B2F35 !important;
-}
-
-#header, #page .container-inner, div.main {
-	background-color: inherit !important;
 }
 
 main {
@@ -24,7 +20,7 @@ main {
 	opacity: 35%;	
 }
 
-.hu-pad {
+.hu-pad, .post-inner > .image-container {
 	padding: 0
 }
 
@@ -33,16 +29,14 @@ main {
 	padding: 0 3.5rem;
 }
 
-.post-inner > .image-container {
-	padding: 0;
-}
-
 #nav-topbar .nav li a {
 	color: #666;
 }
+
 header {
 	padding-top: 0 !important;
 }
+
 nav {
 	position: static !important;
 }
