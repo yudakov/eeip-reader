@@ -107,7 +107,7 @@ main h1 {
 
 main div p, main div span {
 	/* размер шрифта основного текста */
-	font-size: 1.2em !important;
+	font-size: 2rem !important;
 }
 
 main span[class^="ProgressBar_label__text__"] {
@@ -131,6 +131,10 @@ main ol {
 	border-bottom: 1px solid #ccc;
 	padding-top: 1em;
 	padding-bottom: 1em;
+}
+
+main div[id^="ftn"] span {
+	font-size: 75% !important;
 }
 
 footer *, header * {
