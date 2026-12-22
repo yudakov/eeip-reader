@@ -6,6 +6,7 @@ main {
 	max-width: 56em !important;
 	padding: 0 3em 1.5em 3em !important;
 	background-color: #fff;
+	box-shadow: 0 0 1em #131416;
 }
 
 header {
