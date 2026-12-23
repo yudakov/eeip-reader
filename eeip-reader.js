@@ -29,12 +29,8 @@
 		on(place, "click", (ev) => {
 			if (d.fullscreenElement)
 				d.exitFullscreen();
-			else {
-				let body = d.body;
-				body.style.overflowX = "auto";
-				body.style.overflowY = "auto";
-				body.requestFullscreen();
-			}
+			else
+				d.body.requestFullscreen();
 		});
 	};
 	if (d.fullscreenEnabled)
