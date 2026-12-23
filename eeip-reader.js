@@ -41,13 +41,12 @@
 			else d.body.requestFullscreen();
 		});
 	};
-	
+
 	if (d.fullscreenEnabled) {
 		init();
 
 		let prev = window.location.href;
-
-		new MutationObserver((mutations) => {
+		new MutationObserver(() => {
 			let cur = window.location.href;
 			if (cur !== prev) {
 				prev = cur;
