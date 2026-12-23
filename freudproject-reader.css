@@ -14,6 +14,15 @@ main {
 	box-shadow: 0 0 2em #131416;
 }
 
+main > .page-title {
+	background-color1: #2B2F35 !important;
+	display: none;
+}
+
+.span-reading-time {
+	display: none !important;
+}
+
 .alx-tabs-container li {
 	border: none;
 }
@@ -27,19 +36,107 @@ main {
 	padding: 0
 }
 
-.post-inner > h1,
+article {
+	padding: 0 2em;
+}
+
+article.post {
+	padding: 0;
+}
+
 .post-inner > div {
 	padding: 0 3.5rem;
+}
+
+.post-inner > div.post-thumbnail {
+	padding: 0;
+}
+
+.post-inner > h2 {
+	padding: 0 3.5rem;
+	line-height: 2rem !important;
+}
+
+.featured .post-title {
+	line-height: inherit;
+}
+
+.entry-summary p {
+	color: #999;
+	margin-top: 0.5rem;
+}
+
+.post-inner > h1 {
+	padding: 2rem 3.5rem;
+	line-height: 125% !important;
+}
+
+.post-title {
+	margin-bottom: 0;
 }
 
 #nav-topbar .nav li a {
 	color: #666;
 }
 
+#nav-topbar .nav li a:hover,
+#nav-topbar .nav li.current-menu-item > a {
+	font-weight: inherit;
+}
+
 header {
 	padding-top: 0 !important;
+	margin-bottom: 25px;
 }
 
 nav {
 	position: static !important;
+}
+
+.search-expand {
+	z-index: 2;
+}
+
+.entry a:hover {
+	font-weight: inherit;
+}
+
+.font-effect-shadow-soft {
+	text-shadow: none;
+}
+
+.central-header-zone,
+.post-nav,
+#pro-related-posts-wrapper,
+#comments,
+.flex-control-nav,
+.flex-direction-nav,
+#nav-footer {
+	display: none;
+}
+.post-list, .post-list .post-row {
+	margin: 0;
+	padding: 0;
+}
+
+.image-caption {
+	color: inherit;
+}
+
+.entry blockquote {
+	border: none;
+}
+
+.entry-inner > table * {
+	color: #999 !important;
+	border-color: #999 !important;
+}
+
+.post-byline {
+	opacity: 50%;
+	display: none;
+}
+
+.sidebar {
+	display: none;
 }
