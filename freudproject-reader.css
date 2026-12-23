@@ -1,3 +1,6 @@
+/* 
+Режим чтения для сайта: https://freudproject.ru/
+*/
 *, #header, #page .container-inner, div.main {
 	background-color: inherit !important;
 }
