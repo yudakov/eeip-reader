@@ -211,6 +211,9 @@ html {
 	main {
 		box-shadow: 0 0 2em #000;
 	}
+	aside * {
+		color: #888;
+	}
 	aside div[class^='LecturesSidebar_topic__title_wrapper__'] {
 		background-image: linear-gradient(to right, #2b2f35, #131416) !important;
 	}
