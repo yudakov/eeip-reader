@@ -1,4 +1,4 @@
-// Кнопка переключения в полноэкранный режим
+// Кнопка переключения в полноэкранный режим eeip.online
 (function () {
 	let d = document;
 	let on = (el, ev, h) => el.addEventListener(ev, h);
