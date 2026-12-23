@@ -190,3 +190,7 @@ footer *, header * {
 footer a[class*="SocialNetwork_link__"] {
 	background-color: #444;
 }
+
+body {
+	scrollbar-color: #424851 #2B2F35;
+}
