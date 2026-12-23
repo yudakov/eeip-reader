@@ -220,6 +220,6 @@ html {
 	header {
 		background-color: #131416 !important;
 		border-color: #2b2f35 !important;
-		filter: blur(0.6px);
+		filter: blur(0.75px);
 	}
 }
