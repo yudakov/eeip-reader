@@ -41,5 +41,27 @@
 			else d.body.requestFullscreen();
 		});
 	};
-	if (d.fullscreenEnabled) init();
+	if (d.fullscreenEnabled) {
+		init();
+
+		//let loc = window.location;
+		let prev = window.location.href;
+
+		new MutationObserver((mutations) => {
+			let cur = window.location.href;
+			if (cur !== prev) {
+				prev = cur;
+				let fs = d.fullscreenElement;
+				if (fs)
+					fs.scrollTo({
+						top: 0,
+						left: 0,
+						behavior: 'smooth'
+					});
+			}
+		}).observe(d, {
+			subtree: true,
+			childList: true,
+		});
+	}
 })();
