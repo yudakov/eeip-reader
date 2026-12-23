@@ -53,11 +53,7 @@
 				prev = cur;
 				let fs = d.fullscreenElement;
 				if (fs)
-					fs.scrollTo({
-						top: 0,
-						left: 0,
-						behavior: 'smooth'
-					});
+					fs.scrollTo(0, 0);
 			}
 		}).observe(d, {
 			subtree: true,
