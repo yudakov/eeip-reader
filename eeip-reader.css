@@ -1,10 +1,12 @@
 /* Режим чтения лекций eeip.online */
-body, header, footer,
-div[class^="LecturesPreview_lectures_menu__"] {
-	background-color: #2B2F35 !important;
+body,
+header,
+footer,
+div[class^='LecturesPreview_lectures_menu__'] {
+	background-color: #2b2f35 !important;
 }
 
-div[class^="LecturesPreview_lectures_menu__"] button {
+div[class^='LecturesPreview_lectures_menu__'] button {
 	background-color: #424851 !important;
 	padding: 10px;
 }
@@ -15,21 +17,21 @@ main {
 	box-shadow: 0 0 2em #131416;
 }
 
-main[class*="ChapterLayout_main__"] {
+main[class*='ChapterLayout_main__'] {
 	max-width: 57em !important;
 	padding-top: 0 !important;
 }
 
 header {
 	position: inherit !important;
-	border-color: #34393F !important;
+	border-color: #34393f !important;
 }
 
 header a {
 	background: default !important;
 }
 
-header a[class*="button_root--green-light__"] {
+header a[class*='button_root--green-light__'] {
 	background-color: inherit !important;
 }
 
@@ -39,60 +41,62 @@ aside * {
 	color: #aaa;
 }
 
-aside a[class*="ChapterItem_disabled_link__"] {
+aside a[class*='ChapterItem_disabled_link__'] {
 	color: #666;
 }
 
-aside a[class*="ChapterItem_disabled_link--active"] {
+aside a[class*='ChapterItem_disabled_link--active'] {
 	color: #000;
 	font-weight: bold;
 }
 
-aside div[class*="ChapterItem_link--active__"] {
+aside div[class*='ChapterItem_link--active__'] {
 	background-color: #424851 !important;
 	border-radius: 2px;
 }
 
-aside div[class^="sidebar_fixed__"] {
+aside div[class^='sidebar_fixed__'] {
 	height: auto !important;
 	position: none !important;
 }
 
-aside div[class^="sidebar_fixed__"]::before,
-aside div[class^="sidebar_fixed__"]::after {
+aside div[class^='sidebar_fixed__']::before,
+aside div[class^='sidebar_fixed__']::after {
 	display: none;
 }
 
-main[class*="ChapterLayout_main__"] div,
-main[class*="ChapterLayout_main__"] li {
+main[class*='ChapterLayout_main__'] div,
+main[class*='ChapterLayout_main__'] li {
 	font-family: Times New Roman !important;
 }
 
-div[class^="Contacts_container__"] {
+div[class^='Contacts_container__'] {
 	background-color: #fff;
 	padding: 2em;
 }
 
-main div[class^="CSVPreview_root__"] p {
+main div[class^='CSVPreview_root__'] p {
 	line-height: 1.2em;
 	text-indent: 4rem;
 	text-align: justify;
 	hyphens: auto;
 }
 
-main div[class^="CSVPreview_root__"] p,
-main div[class^="CSVPreview_root__"] span,
-main div[class^="CSVPreview_root__"] li {
+main div[class^='CSVPreview_root__'] p,
+main div[class^='CSVPreview_root__'] span,
+main div[class^='CSVPreview_root__'] li {
 	font-size: 2rem !important;
 }
 
-main div[class^="CSVPreview_root__"] p[align=center] {
+main div[class^='CSVPreview_root__'] p[align='center'] {
 	text-indent: 0;
 	text-align: center;
 	hyphens: none;
 }
 
-main h1, aside a, aside h4 {
+main h1,
+aside a,
+aside h4 {
 	line-height: inherit !important;
 }
 
@@ -100,19 +104,19 @@ aside ul {
 	padding-left: 1.5em;
 }
 
-aside ul[class^="LecturesSidebar_list__"] {
+aside ul[class^='LecturesSidebar_list__'] {
 	padding-left: 0;
 }
 
-aside div[class^="LecturesSidebar_lecture__title_wrapper__"],
-aside div[class^="LecturesSidebar_topic__title_wrapper__"],
-aside div[class^="ChapterItem_link__"] {
+aside div[class^='LecturesSidebar_lecture__title_wrapper__'],
+aside div[class^='LecturesSidebar_topic__title_wrapper__'],
+aside div[class^='ChapterItem_link__'] {
 	padding-left: 0.5em;
 }
 
-aside div[class^="LecturesSidebar_topic__title_wrapper__"] {
+aside div[class^='LecturesSidebar_topic__title_wrapper__'] {
 	border-radius: 0;
-	background-image: linear-gradient(to right, #34393F, #2B2F35) !important;
+	background-image: linear-gradient(to right, #34393f, #2b2f35) !important;
 }
 
 aside li {
@@ -123,11 +127,11 @@ aside a {
 	padding: 0.125em 0;
 }
 
-aside div[class^="LecturesSidebar_lecture__title__"] {
+aside div[class^='LecturesSidebar_lecture__title__'] {
 	padding-bottom: 0;
 }
 
-aside ul[class^="LecturesSidebar_content_list__"] {
+aside ul[class^='LecturesSidebar_content_list__'] {
 	padding-top: 0.5em;
 	padding-bottom: 0.5em;
 }
@@ -136,11 +140,13 @@ main h1 {
 	line-height: 1em !important;
 }
 
-main span[class^="ProgressBar_label__text__"] {
+main span[class^='ProgressBar_label__text__'] {
 	font-size: 1.4rem !important;
 }
 
-main ol, main ol span, main table,
+main ol,
+main ol span,
+main table,
 main table span {
 	font-size: 1.85rem !important;
 }
@@ -156,36 +162,37 @@ main ol {
 	padding-bottom: 1em;
 }
 
-main div[id^="ftn"] span {
+main div[id^='ftn'] span {
 	font-size: 75% !important;
 }
 
-main div.grid p, main div.grid span {
+main div.grid p,
+main div.grid span {
 	font-family: Mulish, Arial, Helvetica, sans-serif !important;
 	font-size: 1.25rem !important;
 	line-height: 1.1em;
 }
 
-main div.grid li[class^="event_list_list__item__"] {
+main div.grid li[class^='event_list_list__item__'] {
 	white-space: inherit;
-	
 }
 
-main div.grid div[class^="event_list_list__item__"] {
+main div.grid div[class^='event_list_list__item__'] {
 	padding: 0;
 	height: auto;
 	opacity: 50%;
 }
 
-main div[class^="cell_wrapper__"] {
+main div[class^='cell_wrapper__'] {
 	padding: 0;
 }
 
-footer *, header * {
+footer *,
+header * {
 	color: #666 !important;
 }
 
-footer a[class*="SocialNetwork_link__"] {
+footer a[class*='SocialNetwork_link__'] {
 	background-color: #444;
 }
 
@@ -194,5 +201,21 @@ body {
 }
 
 html {
-	scrollbar-color: #424851 #2B2F35;
+	scrollbar-color: #424851 #2b2f35;
+}
+
+:fullscreen {
+	#root {
+		background-color: #131416;
+	}
+	main {
+		box-shadow: 0 0 2em #000;
+	}
+	aside div[class^='LecturesSidebar_topic__title_wrapper__'] {
+		background-image: linear-gradient(to right, #2b2f35, #131416) !important;
+	}
+	header {
+		background-color: #131416 !important;
+		border-color: #2b2f35 !important;
+	}
 }
