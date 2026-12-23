@@ -193,5 +193,6 @@ footer a[class*="SocialNetwork_link__"] {
 }
 
 body {
+	overflow: auto;
 	scrollbar-color: #424851 #2B2F35;
 }
