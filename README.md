@@ -1,5 +1,4 @@
-Режим чтения лекций для сайта eeip.online
-=========================================
+# Режим чтения для сайта eeip.online
 
 ## Как установить:
 1. Открываем браузер Chrome, устанавливаем для него расширение: [User JavaScript and CSS](https://chromewebstore.google.com/detail/user-javascript-and-css/nbhcbdghjpllgmfilhnhkllmkecfmpld).
