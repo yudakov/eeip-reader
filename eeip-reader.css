@@ -36,9 +36,6 @@ header a[class*="button_root--green-light__"] {
 aside * {
 	background: inherit !important;
 	border: none !important;
-}
-
-aside * {
 	color: #aaa;
 }
 
@@ -194,5 +191,8 @@ footer a[class*="SocialNetwork_link__"] {
 
 body {
 	overflow: auto;
+}
+
+html {
 	scrollbar-color: #424851 #2B2F35;
 }
