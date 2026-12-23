@@ -1,4 +1,4 @@
-// Добавляет кнопку переключения в полнокранный режим
+// Кнопка переключения в полноэкранный режим
 (function () {
 	let d = document;
 	let on = (el, ev, h) => el.addEventListener(ev, h);
@@ -29,8 +29,12 @@
 		on(place, "click", (ev) => {
 			if (d.fullscreenElement)
 				d.exitFullscreen();
-			else
-				$("body").requestFullscreen();
+			else {
+				let body = d.body;
+				body.style.overflowX = "auto";
+				body.style.overflowY = "auto";
+				body.requestFullscreen();
+			}
 		});
 	};
 	if (d.fullscreenEnabled)
