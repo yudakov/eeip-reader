@@ -217,7 +217,7 @@ html {
 	aside div[class^='LecturesSidebar_topic__title_wrapper__'] {
 		background-image: linear-gradient(to right, #2b2f35, #131416) !important;
 	}
-	header {
+	header, footer {
 		background-color: #131416 !important;
 		border-color: #2b2f35 !important;
 		filter: blur(0.75px);
