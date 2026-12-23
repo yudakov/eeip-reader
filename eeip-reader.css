@@ -187,9 +187,17 @@ main div[class^='cell_wrapper__'] {
 	padding: 0;
 }
 
+body,
 footer *,
 header * {
 	color: #666 !important;
+}
+
+div[class^="paper_root__"],
+div.react-tabs__tab-panel,
+main,
+div[class^="event_popup_wrapper__"]{
+	color: #222626 !important;
 }
 
 footer a[class*='SocialNetwork_link__'] {
@@ -210,6 +218,7 @@ html {
 	}
 	main {
 		box-shadow: 0 0 2em #000;
+		color: #151818 !important;
 	}
 	aside * {
 		color: #888;
