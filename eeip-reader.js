@@ -1,4 +1,4 @@
-// Кнопка полноэкранного режима eeip.online
+// Полноэкранный режим eeip.online
 (function () {
 	let d = document;
 	let on = (el, ev, h) => el.addEventListener(ev, h);
@@ -64,6 +64,7 @@
 
 		on(d, 'keydown', (e) => {
 			if (e.key === 'F11') {
+				// Без этого escape не работает
 				e.preventDefault();
 				toggleFullscreen();
 			}
