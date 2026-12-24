@@ -1,30 +1,51 @@
 /* Режим чтения лекций eeip.online */
+:root {
+	--bg-0: #131416;
+	--bg-root: #2b2f35;
+	--bg-2: #34393f;
+	--bg-3: #424851;
+	--fg-main: #cccfcf;
+	--fg-footer: #aaafaf;
+	--fg-widget: #888e8e;
+	--fg-dark: #222626;
+	--fg-dark2: #151818;
+}
+
 body,
 header,
 footer,
 div[class^='LecturesPreview_lectures_menu__'] {
-	background-color: #2b2f35 !important;
+	background-color: var(--bg-root) !important;
+	color: var(--fg-footer);
 }
 
-div[class^='LecturesPreview_lectures_menu__'] button {
-	background-color: #424851 !important;
-	padding: 10px;
+html {
+	overflow-y: scroll;
 }
 
-main {
-	padding: 1em 4em 1.5em 4em !important;
-	background-color: #fff;
-	box-shadow: 0 0 2em #131416;
+body * {
+	color: inherit !important;
 }
 
-main[class*='ChapterLayout_main__'] {
-	max-width: 57em !important;
-	padding-top: 0 !important;
+footer *,
+header * {
+	color: var(--fg-widget) !important;
+}
+
+div[class^="NotifyButton_container__"] path,
+div[class^="StudentCourse_dashboard__"] path {
+	stroke: var(--fg-widget);
+}
+
+div[class^="logo_wrapper__"] > svg {
+	filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, .5)) !important;
 }
 
 header {
-	position: inherit !important;
-	border-color: #34393f !important;
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+	position: relative !important;
+	border-color: var(--bg-2) !important;
 }
 
 header a {
@@ -35,10 +56,157 @@ header a[class*='button_root--green-light__'] {
 	background-color: inherit !important;
 }
 
+.tab_root a > * {
+  display: inline-block;
+  padding: 1em 0;
+}
+
+div[class^="StudentHeader_popover__"] {
+	width: auto;
+	background-color: var(--bg-2) !important;
+	color: var(--fg-footer);
+	left: 40%;
+}
+
+div[class^="StudentHeader_popover__"] a,
+div[class^="StudentHeader_popover__"] .link {
+	padding: 1em 2em;
+}
+div[class^="StudentHeader_popover__"] a,
+div[class^="StudentHeader_popover__"] h4 {
+	display: none;
+}
+div[class^="StudentHeader_content__"] {
+	padding: 0 !important;
+}
+
+
+
+div[class^="StudentCourse_sticker__"] {
+	background-color: inherit !important;
+	padding-left: 0;
+}
+
+div[class^="paper_root__"] {
+	background-color: var(--bg-3);
+	border-color: var(--bg-3);
+	color: var(--fg-main) !important;
+}
+
+div[class^="SectionCard_info_wrapper__"] p,
+
+span[class^="VideoCard_date__"] {
+	opacity: 40%;
+}
+
+span[class^="Test_maximum_score__"] {
+	background-color: var(--bg-2);
+	opacity: 40%;
+}
+
+div[class^="student_profile_info_section_value__"],
+input[class*="student_profile_info_input__"] {
+	color: var(--fg-dark) !important;
+}
+
+/* Contacts */
+
+div[class^="Contacts_container__"] {
+	padding: 1em 4em 1.5em 4em !important;
+	margin-top: 0;
+}
+
+h1[class^="Contacts_heading__"] {
+	line-height: 1em !important;
+}
+
+div[class^="ContactCard_content__"] * {
+	color: var(--fg-widget) !important;
+}
+
+div[class^="ContactCard_title__"] {
+	color: var(--fg-main) !important;
+}
+
+div[class^="ContactCard_action__"] > button {
+	background-color: var(--bg-3) !important;
+	color: var(--fg-widget) !important;
+}
+
+li[class^="Contacts_tab__"] {
+	background-color: var(--bg-2);
+}
+
+li[class^="Contacts_tab__"].react-tabs__tab--selected {
+	background-color: var(--bg-0);
+}
+
+/* -------- */
+
+div[class^='LecturesPreview_lectures_menu__'] button {
+	background-color: var(--bg-3) !important;
+	padding: 10px;
+}
+
+main {
+	padding: 1em 4em 1.5em 4em !important;
+}
+
+main[class*='ChapterLayout_main__'] {
+	max-width: 57em !important;
+	padding-top: 0 !important;
+	background-color: #fff;
+	box-shadow: 0 0 2em var(--bg-0);
+	color: var(--fg-dark) !important;
+}
+
+/* Disciplines */
+
+main[class*="StudentMain_main__"] .react-tabs__tab {
+	background-color: var(--bg-2) !important;
+}
+main[class*="StudentMain_main__"] .react-tabs__tab--selected {
+	background-color: var(--bg-0) !important;
+}
+
+div[class^="DisciplinesItem_root__"] {
+	background-color: var(--bg-3);
+	border-color: var(--bg-3) !important;
+}
+div[class^="DisciplinesItem_root__"] h4 {
+	color: var(--fg-main) !important;
+}
+span[class^="DisciplinesItem_deadline__"] {
+	opacity: 50%;
+}
+
+/* ---- */
+
+/* Record */
+
+ul[class^="UserRecordPanelTable_tabList__"]
+li[aria-selected="false"] {
+	color: var(--fg-widget) !important;
+}
+
+div[class*="ScorecardList_row__"] {
+	border-color: var(--fg-widget) !important;
+}
+
+div[class*="ScorecardList_header__"] {
+	color: var(--fg-widget) !important;
+}
+
+ul[class^="ScoreCard_tabs__"] li[aria-selected=false] {
+	background-color: var(--bg-2) !important;
+}
+/* ---- */
+
+/* Reader */
+
 aside * {
 	background: inherit !important;
 	border: none !important;
-	color: #aaa;
 }
 
 aside a[class*='ChapterItem_disabled_link__'] {
@@ -46,12 +214,12 @@ aside a[class*='ChapterItem_disabled_link__'] {
 }
 
 aside a[class*='ChapterItem_disabled_link--active'] {
-	color: #000;
+	color: #000 !important;
 	font-weight: bold;
 }
 
 aside div[class*='ChapterItem_link--active__'] {
-	background-color: #424851 !important;
+	background-color: var(--bg-3) !important;
 	border-radius: 2px;
 }
 
@@ -68,11 +236,6 @@ aside div[class^='sidebar_fixed__']::after {
 main[class*='ChapterLayout_main__'] div,
 main[class*='ChapterLayout_main__'] li {
 	font-family: Times New Roman !important;
-}
-
-div[class^='Contacts_container__'] {
-	background-color: #fff;
-	padding: 2em;
 }
 
 main div[class^='CSVPreview_root__'] p {
@@ -116,7 +279,7 @@ aside div[class^='ChapterItem_link__'] {
 
 aside div[class^='LecturesSidebar_topic__title_wrapper__'] {
 	border-radius: 0;
-	background-image: linear-gradient(to right, #34393f, #2b2f35) !important;
+	background-image: linear-gradient(to right, var(--bg-2), var(--bg-root)) !important;
 }
 
 aside li {
@@ -173,6 +336,10 @@ main div.grid span {
 	line-height: 1.1em;
 }
 
+/* ---- */
+
+/* Events */
+
 main div.grid li[class^='event_list_list__item__'] {
 	white-space: inherit;
 }
@@ -183,25 +350,38 @@ main div.grid div[class^='event_list_list__item__'] {
 	opacity: 50%;
 }
 
+div[class^="event_popup_wrapper__"],
+div[class^="cell_event_list_wrapper__"] {
+	color: var(--fg-dark) !important;
+}
+
+div[class^="student_events_tabs_wrapper__"]
+button[class*="button_root--tabs__"] {
+	background-color: var(--bg-2);
+}
+
+div[class^="student_events_tabs_wrapper__"] a {
+	border-color: transparent;
+	padding: 0 16px;
+}
+div[class^="student_events_time__"] path {
+	stroke: var(--fg-widget);
+}
+
+/* Button Roots */
+
+button[class*="button_root--success__"] {
+	color: white !important;
+}
+
+/* ---- */
+
 main div[class^='cell_wrapper__'] {
 	padding: 0;
 }
 
-body,
-footer *,
-header * {
-	color: #666 !important;
-}
-
-div[class^="paper_root__"],
-div.react-tabs__tab-panel,
-main,
-div[class^="event_popup_wrapper__"]{
-	color: #222626 !important;
-}
-
 footer a[class*='SocialNetwork_link__'] {
-	background-color: #444;
+	background-color: var(--bg-3);
 }
 
 body {
@@ -209,26 +389,27 @@ body {
 }
 
 html {
-	scrollbar-color: #424851 #2b2f35;
+	scrollbar-color: var(--bg-3) var(--bg-root);
 }
 
 :fullscreen {
 	#root {
-		background-color: #131416;
+		background-color: var(--bg-0);
 	}
-	main {
+	main[class*='ChapterLayout_main__'] {
 		box-shadow: 0 0 2em #000;
-		color: #151818 !important;
+		color: var(--fg-dark2) !important;
 	}
-	aside * {
-		color: #888;
+	ul[class^="LecturesSidebar_list__"] {
+		color: #888 !important;
 	}
 	aside div[class^='LecturesSidebar_topic__title_wrapper__'] {
-		background-image: linear-gradient(to right, #2b2f35, #131416) !important;
+		background-image: linear-gradient(to right, var(--bg-root), var(--bg-0)) !important;
 	}
 	header, footer {
-		background-color: #131416 !important;
-		border-color: #2b2f35 !important;
-		filter: blur(0.75px);
+		background-color: var(--bg-0) !important;
+		border-color: var(--bg-root) !important;
+		filter: blur(0.6px);
+		opacity: 50%;
 	}
 }
