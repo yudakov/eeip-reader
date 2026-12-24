@@ -9,15 +9,15 @@
 		if (args) {
 			for (let key in args) {
 				let value = args[key];
-				if (key == 'childNodes') {
+				if (key == 'childNodes') { // Дочерние узлы
 					for (let i = 0, l = value.length; i < l; ++i)
 						el.appendChild(value[i]);
-				} else if (key == 'style') {
+				} else if (key == 'style') { // Стили
 					for (let k in value) el.style[k] = value[k];
-				} else if (key.indexOf('on') == 0) {
+				} else if (key.indexOf('on') == 0) { // События
 					let evnt = key.substr(2);
 					on(el, evnt, (e) => value.call(el, e));
-				} else {
+				} else { // Свойства
 					el[key] = value;
 				}
 			}
