@@ -3,6 +3,7 @@
 	let d = document;
 	let on = (el, ev, h) => el.addEventListener(ev, h);
 	let $ = (sel, par) => (par || d).querySelector(sel);
+	
 	let ce = (tag, args) => {
 		let el = d.createElement(tag);
 		if (args) {
@@ -16,7 +17,7 @@
 						el.style[k] = value[k];
 				} else if (key.indexOf("on") == 0) {
 					let evnt = key.substr(2);
-					on(el, evnt, (e) => value.apply(el, e));
+					on(el, evnt, (e) => value.call(el, e));
 				} else {
 					el[key] = value;
 				}
@@ -34,7 +35,7 @@
 
 		let btnClass = $('button', menu).className;
 
-		let btn = ce('div', {
+		let button = ce('div', {
 			style: {
 				position: 'relative',
 			},
@@ -54,7 +55,7 @@
 			},
 		});
 
-		menu.appendChild(btn);
+		menu.appendChild(button);
 	};
 
 	if (d.fullscreenEnabled) {
