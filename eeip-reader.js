@@ -1,4 +1,4 @@
-// Кнопка переключения в полноэкранный режим eeip.online
+// Кнопка полноэкранного режима eeip.online
 (function () {
 	let d = document;
 	let on = (el, ev, h) => el.addEventListener(ev, h);
@@ -20,10 +20,10 @@
 			return;
 		}
 
-		let prev = $('button', menu);
+		let btnClass = $('button', menu).className;
 
 		let btn = ce('button', {
-			className: prev.className,
+			className: btnClass,
 			title: 'Полный экран',
 			innerHTML:
 				'<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-fullscreen" viewBox="0 0 16 16">' +
@@ -34,11 +34,12 @@
 		let place = ce('div');
 		place.style.position = 'relative';
 		place.appendChild(btn);
+		
 		menu.appendChild(place);
 
 		on(place, 'click', (ev) => {
 			if (d.fullscreenElement) d.exitFullscreen();
-			else d.body.requestFullscreen();
+			else d.documentElement.requestFullscreen();
 		});
 	};
 
@@ -54,7 +55,7 @@
 				if (fs)
 					fs.scrollTo(0, 0);
 			}
-		}).observe(d, {
+		}).observe(d.body, {
 			subtree: true,
 			childList: true,
 		});
