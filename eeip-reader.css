@@ -33,7 +33,7 @@ header * {
 }
 
 div[class^="NotifyButton_container__"] path,
-div[class^="StudentCourse_dashboard__"] path {
+div[class^="StudentCourse_dashboard__"] svg[height="32"] path {
 	stroke: var(--fg-widget);
 }
 
@@ -80,11 +80,13 @@ div[class^="StudentHeader_content__"] {
 	padding: 0 !important;
 }
 
-
-
 div[class^="StudentCourse_sticker__"] {
 	background-color: inherit !important;
 	padding-left: 0;
+}
+
+div[class^="StudentCourse_dashboard__"] svg {
+	opacity: 50%;
 }
 
 div[class^="paper_root__"] {
@@ -179,7 +181,16 @@ div[class^="DisciplinesItem_root__"] h4 {
 span[class^="DisciplinesItem_deadline__"] {
 	opacity: 50%;
 }
-
+span[class^="TeachingStaffItem_role__"] {
+	color1: var(--fg-widget) !important;
+	opacity: 50%;
+}
+p[class^="TeachingStaffItem_name__"] {
+	color: var(--fg-main) !important;	
+}
+div[class^="TeachingStaffItem_user_info__"] button {
+	opacity: 50%;
+}
 /* ---- */
 
 /* Record */
@@ -384,15 +395,11 @@ footer a[class*='SocialNetwork_link__'] {
 	background-color: var(--bg-3);
 }
 
-body {
-	overflow: auto;
-}
-
 html {
 	scrollbar-color: var(--bg-3) var(--bg-root);
 }
 
-:fullscreen {
+@media (display-mode: fullscreen) {
 	#root {
 		background-color: var(--bg-0);
 	}
@@ -411,5 +418,8 @@ html {
 		border-color: var(--bg-root) !important;
 		filter: blur(0.6px);
 		opacity: 50%;
+	}
+	html {
+		scrollbar-color: var(--bg-root) var(--bg-0);
 	}
 }
