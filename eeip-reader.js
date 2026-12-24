@@ -74,6 +74,7 @@
 		new MutationObserver(() => {
 			let cur = location.href;
 			if (cur !== prev) {
+				// Переход по history API - наверх
 				prev = cur;
 				let fs = d.fullscreenElement;
 				if (fs) fs.scrollTo(0, 0);
