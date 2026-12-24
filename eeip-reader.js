@@ -3,19 +3,18 @@
 	let d = document;
 	let on = (el, ev, h) => el.addEventListener(ev, h);
 	let $ = (sel, par) => (par || d).querySelector(sel);
-	
+
 	let ce = (tag, args) => {
 		let el = d.createElement(tag);
 		if (args) {
 			for (let key in args) {
-					let value = args[key];
+				let value = args[key];
 				if (key == 'childNodes') {
 					for (let i = 0, l = value.length; i < l; ++i)
 						el.appendChild(value[i]);
 				} else if (key == 'style') {
-					for (let k in value) 
-						el.style[k] = value[k];
-				} else if (key.indexOf("on") == 0) {
+					for (let k in value) el.style[k] = value[k];
+				} else if (key.indexOf('on') == 0) {
 					let evnt = key.substr(2);
 					on(el, evnt, (e) => value.call(el, e));
 				} else {
@@ -24,6 +23,11 @@
 			}
 		}
 		return el;
+	};
+
+	let toggleFullscreen = () => {
+		if (d.fullscreenElement) d.exitFullscreen();
+		else d.documentElement.requestFullscreen();
 	};
 
 	let init = () => {
@@ -49,10 +53,7 @@
 						'</svg>',
 				}),
 			],
-			onclick: (e) => {
-				if (d.fullscreenElement) d.exitFullscreen();
-				else d.documentElement.requestFullscreen();
-			},
+			onclick: toggleFullscreen
 		});
 
 		menu.appendChild(button);
@@ -60,6 +61,13 @@
 
 	if (d.fullscreenEnabled) {
 		init();
+
+		on(d, 'keydown', (e) => {
+			if (e.key === 'F11') {
+				e.preventDefault();
+				toggleFullscreen();
+			}
+		});
 
 		let prev = location.href;
 		new MutationObserver(() => {
