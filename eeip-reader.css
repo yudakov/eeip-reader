@@ -96,12 +96,17 @@ div[class^="paper_root__"] {
 }
 
 div[class^="SectionCard_info_wrapper__"] p,
-
 span[class^="VideoCard_date__"] {
 	opacity: 40%;
 }
 
-span[class^="Test_maximum_score__"] {
+div[class^="SectionCard_info_wrapper__"] span {
+	// Форма сбора заявок
+	background-color: transparent !important;
+}
+
+span[class^="Test_maximum_score__"],
+span[class^="Task_maximum_score__"]{
 	background-color: var(--bg-2);
 	opacity: 40%;
 }
@@ -191,6 +196,9 @@ p[class^="TeachingStaffItem_name__"] {
 div[class^="TeachingStaffItem_user_info__"] button {
 	opacity: 50%;
 }
+main[class*="PagePreview_main__"] * {
+	color: var(--fg-main1) !important;
+}
 /* ---- */
 
 /* Record */
@@ -260,6 +268,10 @@ main div[class^='CSVPreview_root__'] p,
 main div[class^='CSVPreview_root__'] span,
 main div[class^='CSVPreview_root__'] li {
 	font-size: 2rem !important;
+}
+
+main div[class^='CSVPreview_root__'] li {
+	line-height: 1.05em;
 }
 
 main div[class^='CSVPreview_root__'] p[align='center'] {
@@ -347,6 +359,16 @@ main div.grid span {
 	line-height: 1.1em;
 }
 
+div[class*="ChapterPreview_main_content__"] 
+img[style*="float: left"] {
+	margin: 3px 2rem 0 0 !important;
+}
+
+div[class*="ChapterPreview_main_content__"] 
+img[style*="float: right"] {
+	margin: 3px 0 0 2rem !important;
+}
+
 /* ---- */
 
 /* Events */
@@ -397,6 +419,13 @@ footer a[class*='SocialNetwork_link__'] {
 
 html {
 	scrollbar-color: var(--bg-3) var(--bg-root);
+	transition: scrollbar-color .15s ease-in-out;
+}
+#root {
+	transition: background-color .15s ease-in-out, color .15s ease-in-out;
+}
+header, footer {
+	transition: background-color .15s ease-in-out, opacity .15s ease-in-out;
 }
 
 @media (display-mode: fullscreen) {
