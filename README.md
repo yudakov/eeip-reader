@@ -6,7 +6,7 @@
 3. Открываем в браузере какую-нибудь лекцию в разделе "Обучение" на [eeip.online](https://eeip.online/education).
 4. Справа от адресной строки находим иконку "User JavaScript and CSS", выбираем "Новое правило для сайта".
 5. Откроется окно, там:
-   - в поле "SCSS" вставляем текст отсюда: [eeip-reader.css](eeip-reader.css)
+   - в поле "SCSS" вставляем текст отсюда: [eeip-reader.scss](eeip-reader.scss)
    - в поле "JavaScript" вставляем текст отсюда: [eeip-reader.js](eeip-reader.js)
 6. Жмём сохранить. Готово.
 
