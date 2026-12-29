@@ -6,6 +6,7 @@
 	--bg-3: #424851;
 	--bg-4: #525962;
 	--fg-main: #cccfcf;
+	--fg-main2: #dde0e0;
 	--fg-footer: #aaafaf;
 	--fg-widget: #888e8e;
 	--fg-dark: #222626;
@@ -84,27 +85,38 @@ div[class^='StudentHeader_content__'] {
 	padding: 0 !important;
 }
 
-div[class^='StudentCourse_sticker__'] {
-	background-color: inherit !important;
-	padding-left: 0;
+/* Student Course */
+
+main[class*='StudentCourse_main__'] {
+	div[class^='StudentCourse_sticker__'] {
+		background-color: inherit !important;
+		padding-left: 0;
+	}
+
+	div[class^='ProgressBar_root__'] {
+		opacity: 50%;
+	}
+
+	a[class*='Lecture_name__'] h3,
+	a[class*='Task_link__'] {
+		color: var(--fg-main2);
+	}
 }
 
-ul[class*='StudentCourse_section_list__']
-div[class^="ProgressBar_root__"] {
-	opacity: 50%;
-}
-
-div[class^="NotifyItem_link__"],
-div[class^="MessageText_messageContent__"],
-div[class^="Contact_contactTitle__"],
-textarea[class^="MarkdownTextArea_textArea__"] {
+div[class^='NotifyItem_link__'],
+div[class^='MessageText_messageContent__'],
+div[class^='Contact_contactTitle__'],
+textarea[class^='MarkdownTextArea_textArea__'] {
 	color: var(--fg-dark) !important;
 }
 
 div[class^='StudentCourse_dashboard__'] {
 	div[class^='SkillListCard_card__'],
-	li[class^="TeachingStaffItem_item__"] {
+	li[class^='TeachingStaffItem_item__'] {
 		border-color: var(--bg-4);
+	}
+	div[class^='SkillListCard_card__'] {
+		opacity: 50%;
 	}
 
 	svg {
@@ -116,16 +128,39 @@ div[class^='paper_root__'] {
 	background-color: var(--bg-3);
 	border-color: var(--bg-3);
 	color: var(--fg-main) !important;
+	transition:
+		background-color 0.15s ease-in-out,
+		color 0.15s ease-in-out;
 }
 
-div[class^='SectionCard_info_wrapper__'] p,
-span[class^='VideoCard_date__'] {
-	opacity: 40%;
+div[class^='VideoLectures_root__'] {
+	span[class^='VideoCard_date__'] {
+		opacity: 40%;
+	}
+
+	img[class^='iframe_video_image__'] {
+		opacity: 60%;
+	}
+
+	p[class^='VideoCard_name__'] {
+		color: var(--fg-main2) !important;
+		font-size: 1.5rem !important;
+	}
 }
 
-div[class^='SectionCard_info_wrapper__'] span {
-	// Форма сбора заявок
-	background-color: transparent !important;
+div[class^='SectionCard_info_wrapper__'] {
+	p {
+		opacity: 40%;
+	}
+
+	span {
+		// Форма сбора заявок
+		background-color: transparent !important;
+	}
+
+	h2 {
+		color: var(--fg-footer) !important;
+	}
 }
 
 span[class^='Test_maximum_score__'],
@@ -150,6 +185,17 @@ div[class^='student_profile_info_section_key__'] {
 div1[class^='student_profile_info_section_value__'],
 input[class*='student_profile_info_input__'] {
 	color: var(--fg-dark) !important;
+}
+
+/* Video Lecture */
+
+button[class*='VideoLecture_button__'] {
+	border-color: var(--bg-3);
+	background-color: var(--bg-2);
+	&:hover {
+		background-color: var(--bg-3);
+		border-color: var(--bg-4);
+	}
 }
 
 /* Contacts */
@@ -504,6 +550,10 @@ div[class^='student_events_time__'] path {
 	stroke: var(--fg-widget);
 }
 
+div[class*='FinishedEvents_row__'] {
+	border-color: var(--bg-3) !important;
+}
+
 /* Button Roots */
 
 button[class*='button_root--success__'],
@@ -571,5 +621,15 @@ footer {
 
 	html {
 		scrollbar-color: var(--bg-root) var(--bg-0);
+	}
+
+	div[class*='VideoLecture_grid_container__column_right__'],
+	a[class*='GoBackLink_link_prev__'] {
+		opacity: 50%;
+	}
+
+	div[class^='paper_root__'] {
+		background-color: var(--bg-root);
+		border-color: var(--bg-2);
 	}
 }
