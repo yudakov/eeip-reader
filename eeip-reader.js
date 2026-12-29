@@ -37,12 +37,19 @@
 			return;
 		}
 
+		setTimeout(init, 1000);
+
+		let fs_id = 'toggle_fullscreen';
+		
+		let button = $('div#' + fs_id);
+		if (button) {
+			return;
+		}
+		
 		let btnClass = $('button', menu).className;
 
-		let button = ce('div', {
-			style: {
-				position: 'relative',
-			},
+		button = ce('div', {
+			id: fs_id,
 			childNodes: [
 				ce('button', {
 					className: btnClass,
@@ -74,6 +81,7 @@
 		new MutationObserver(() => {
 			let cur = location.href;
 			if (cur !== prev) {
+				console.log(cur);
 				// Переход по history API - наверх
 				prev = cur;
 				let fs = d.fullscreenElement;
