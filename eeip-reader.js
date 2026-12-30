@@ -30,6 +30,10 @@
 		else d.documentElement.requestFullscreen();
 	};
 
+	let done = false;
+	
+	let fs_id = 'toggle_fullscreen';
+		
 	let init = () => {
 		let menu = $('div[class^="methodist_menu_root__"]');
 		if (!menu) {
@@ -37,10 +41,6 @@
 			return;
 		}
 
-		setTimeout(init, 1000);
-
-		let fs_id = 'toggle_fullscreen';
-		
 		let button = $('div#' + fs_id);
 		if (button) {
 			return;
@@ -64,6 +64,7 @@
 		});
 
 		menu.appendChild(button);
+		done = true;
 	};
 
 	if (d.fullscreenEnabled) {
@@ -79,13 +80,18 @@
 
 		let prev = location.href;
 		new MutationObserver(() => {
+			// Переход по history API
 			let cur = location.href;
 			if (cur !== prev) {
-				console.log(cur);
-				// Переход по history API - наверх
 				prev = cur;
 				let fs = d.fullscreenElement;
 				if (fs) fs.scrollTo(0, 0);
+			}
+
+			// Пересоздание DOM
+			if (done && !$('div#' + fs_id)) {
+				done = false;
+				init();
 			}
 		}).observe(d.body, {
 			subtree: true,
