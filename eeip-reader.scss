@@ -98,8 +98,9 @@ main[class*='StudentCourse_main__'] {
 	}
 
 	a[class*='Lecture_name__'] h3,
-	a[class*='Task_link__'] {
-		color: var(--fg-main2);
+	a[class*='Task_link__'],
+	a[target='_blank'] strong {
+		color: var(--fg-main2) !important;
 	}
 }
 
@@ -149,8 +150,8 @@ div[class^='VideoLectures_root__'] {
 }
 
 div[class^='SectionCard_info_wrapper__'] {
-	p {
-		opacity: 40%;
+	p span {
+		color: var(--fg-widget) !important;
 	}
 
 	span {
@@ -260,6 +261,11 @@ main[class*='StudentMain_main__'] {
 	}
 }
 
+span[class^='DisciplinesItem_deadline__'] {
+	opacity: 75%;
+	/*color: #ff8888 !important;*/
+}
+
 div[class^='DisciplinesItem_root__'] {
 	background-color: var(--bg-3);
 	border-color: var(--bg-3) !important;
@@ -270,6 +276,7 @@ div[class^='DisciplinesItem_root__'] {
 
 	div[class^='DisciplinesItem_score__'] {
 		color: var(--fg-dark) !important;
+		background: #ddd;
 		filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.5)) !important;
 	}
 
@@ -280,10 +287,24 @@ div[class^='DisciplinesItem_root__'] {
 			color: var(--fg-main) !important;
 		}
 	}
-}
 
-span[class^='DisciplinesItem_deadline__'] {
-	opacity: 50%;
+	&:has(div[class^='DisciplinesItem_score__']) {
+		background-color: var(--bg-2);
+		border-color: var(--bg-2) !important;
+	
+		h4,
+		div[class^='DisciplinesItem_image_wrapper__'] {
+			opacity: 20%;
+		}
+
+		span[class^='DisciplinesItem_deadline__'] {
+			display: none;
+		}
+
+		div[class^='DisciplinesItem_progress_block__'] {
+			display: none;
+		}
+	}
 }
 
 span[class^='TeachingStaffItem_role__'] {
