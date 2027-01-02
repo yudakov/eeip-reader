@@ -147,6 +147,36 @@ div[class^='VideoLectures_root__'] {
 		color: var(--fg-main2) !important;
 		font-size: 1.5rem !important;
 	}
+
+	div[class^='FilesListMenu_root__'] {
+		display: none;
+	}
+
+	/*div[class^='FilesListMenu_root__'] > button {
+		border: none;
+		background-color: var(--bg-2);
+		padding: 1px 2px;
+
+		div[class*='button_icon__'] {
+			margin-right: 4px;
+		}
+		p {
+			text-align: left;
+		}
+
+		span[class^='FilesListMenu_title__'] {
+			max-height: none;
+			color: var(--fg-widget) !important;
+		}
+	}*/
+
+	/*div[class^='FilesListMenu_root__'] div[class^='drop_menu_wrapper__'] {
+		background-color: var(--bg-2) !important;
+
+		a {
+			height: auto;
+		}
+	}*/
 }
 
 div[class^='SectionCard_info_wrapper__'] {
@@ -242,6 +272,7 @@ main {
 	padding: 1em 4em 1.5em 4em !important;
 }
 
+/* Lecture Content */
 main[class*='ChapterLayout_main__'] {
 	max-width: 57em !important;
 	padding-top: 0 !important;
@@ -268,33 +299,65 @@ span[class^='DisciplinesItem_deadline__'] {
 
 div[class^='DisciplinesItem_root__'] {
 	background-color: var(--bg-3);
-	border-color: var(--bg-3) !important;
+	border: none;
+	box-shadow: 0 0 16px rgba(20, 22, 25, 0.2);
 
 	h4 {
 		color: var(--fg-main) !important;
+		transition: color 0.2s ease-in-out;
 	}
 
 	div[class^='DisciplinesItem_score__'] {
-		color: var(--fg-dark) !important;
-		background: #ddd;
-		filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.5)) !important;
+		padding: 0 2px;
+		filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.33)) !important;
+		bottom: 12px;
+		top: auto;
+		background: none;
 	}
 
 	div[class^='DisciplinesItem_progress_block__'] {
 		background: none;
+		padding: 0 0 12px 6px;
 		filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 1)) !important;
 		span {
 			color: var(--fg-main) !important;
 		}
+		div[class^='icon_root__'] {
+			display: none;
+		}
+		display: none;
+	}
+
+	div[class^='DisciplinesItem_image_wrapper__'] {
+		opacity: 75%;
+		transition: opacity 0.2s ease-in-out;
+	}
+
+	&:hover {
+		box-shadow: 0 0 16px rgba(20, 22, 25, 0.5);
+
+		div[class^='DisciplinesItem_image_wrapper__'] {
+			opacity: 100%;
+		}
+
+		h4 {
+			color: var(--fg-main2) !important;
+		}
+	}
+
+	&.has-deadline {
+		box-shadow1: 0 0 2em var(--bg-0);
+		border-color1: var(--bg-2) !important;
 	}
 
 	&:has(div[class^='DisciplinesItem_score__']) {
+		box-shadow: none;
 		background-color: var(--bg-2);
 		border-color: var(--bg-2) !important;
-	
+
 		h4,
 		div[class^='DisciplinesItem_image_wrapper__'] {
-			opacity: 20%;
+			opacity: 15%;
 		}
 
 		span[class^='DisciplinesItem_deadline__'] {
@@ -412,18 +475,14 @@ main div[class^='CSVPreview_root__'] {
 	}
 
 	td * {
-		font-size: 1.85rem !important;
+		font-size: 1.5rem !important;
 	}
 
 	p[align='center'] {
-		text-indent: 0;
+		text-indent: 0 !important;
 		text-align: center;
 		hyphens: none;
 	}
-}
-
-main h1 {
-	line-height: inherit !important;
 }
 
 aside {
@@ -476,10 +535,11 @@ aside {
 main {
 	h1 {
 		line-height: 1em !important;
+		margin-bottom: 12px !important;
 	}
 
 	span[class^='ProgressBar_label__text__'] {
-		font-size: 1.4rem !important;
+		font-family: Mulish, Arial, Helvetica, sans-serif !important;
 	}
 
 	ol,
@@ -610,6 +670,37 @@ footer {
 		opacity 0.15s ease-in-out;
 }
 
+div[class*='VideoLecture_grid_container__column_right__'] {
+	ul[class^='VideoLecture_file_list__'] a[class*='link_ui_root--download__'] {
+		span {
+			font-size: 1.8rem !important;
+			overflow: visible;
+			color: var(--fg-main) !important;
+		}
+	}
+}
+
+div[class^='ChapterPreview_chapter_count__'],
+p[class^='ChapterPreview_lecture_title__'] {
+	display: none !important;
+}
+
+a[class*='GoBackLink_link_prev__'] {
+	opacity: 0%;
+}
+div[class^='ProgressBar_root__'] {
+	width: auto;
+	div[class^="icon_root__"] {
+		display: none;
+	}
+}
+div[class^='ChapterLayout_progress_bar_container__'] {
+	opacity: 75%;
+	div1[class^='ProgressBar_root__'] {
+		width: auto;
+	}
+}
+
 @media (display-mode: fullscreen) {
 	#root {
 		background-color: var(--bg-0);
@@ -644,13 +735,34 @@ footer {
 		scrollbar-color: var(--bg-root) var(--bg-0);
 	}
 
-	div[class*='VideoLecture_grid_container__column_right__'],
-	a[class*='GoBackLink_link_prev__'] {
+	div[class*='VideoLecture_grid_container__column_right__'] {
 		opacity: 50%;
 	}
 
 	div[class^='paper_root__'] {
 		background-color: var(--bg-root);
 		border-color: var(--bg-2);
+	}
+}
+
+@media print {
+	header,
+	footer,
+	aside,
+	div[class^='ChapterLayout_progress_bar_container__'],
+	div[class^='ChapterPreview_chapter_count__'],
+	p[class^='ChapterPreview_lecture_title__'],
+	div[class^='ChapterPreview_pagination_block__'] {
+		display: none !important;
+	}
+	main {
+		box-shadow: none !important;
+		padding: 1em 3em !important;
+
+		div[class^='CSVPreview_root__'] p,
+		div[class^='CSVPreview_root__'] span,
+		div[class^='CSVPreview_root__'] li {
+			font-size: 14pt !important;
+		}
 	}
 }
